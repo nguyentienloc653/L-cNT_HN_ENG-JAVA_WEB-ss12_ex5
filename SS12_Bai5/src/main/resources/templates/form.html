@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+
+<h2>Form Doctor</h2>
+
+<form th:action="@{/doctors/add}" method="post">
+
+  ID: <input name="id"><br>
+  Name: <input name="name"><br>
+  Specialization: <input name="specialization"><br>
+  Experience: <input name="experience"><br>
+  Phone: <input name="phone"><br>
+  Address: <input name="address"><br>
+  Join Date: <input name="joinDate"><br>
+  Avatar: <input name="avatar"><br>
+
+  <button type="submit">Save</button>
+</form>
+
+</body>
+</html>
